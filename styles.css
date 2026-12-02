@@ -87,3 +87,6 @@ footer.site p { margin: 6px 0; }
 .doc th:first-child, .doc td:first-child { width: 34%; padding-left: 0; }
 .doc th { font-weight: 700; color: var(--ink); background: #F5F6FA; }
 @media (max-width: 560px) { .doc .toc { columns: 1; } }
+
+/* Keep each menu link on one line */
+header.site nav a { white-space: nowrap; }
